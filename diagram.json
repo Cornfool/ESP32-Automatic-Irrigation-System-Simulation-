@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "author": "Velxio",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-velxio-esp32",
+      "id": "esp32",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dfr-soil-moisture",
+      "id": "dfr_soil_moisture_1798274691869_crtyfch17",
+      "top": 140,
+      "left": -306,
+      "attrs": {
+        "moisture": 19
+      }
+    },
+    {
+      "type": "wokwi-ds3231",
+      "id": "ds3231_1798275084163_e94izln9z",
+      "top": 32,
+      "left": -225,
+      "attrs": {
+        "temperature": 25
+      }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb_led_1798275108279_x9smswij0",
+      "top": 0,
+      "left": 272,
+      "attrs": {
+        "ledRed": 0,
+        "ledGreen": 0,
+        "ledBlue": 0,
+        "common": "auto"
+      }
+    },
+    {
+      "type": "wokwi-lcd1602-i2c",
+      "id": "lcd1602_i2c_1798275121138_yv57xkxh0",
+      "top": 174,
+      "left": 373,
+      "attrs": {
+        "i2cAddress": "0x27",
+        "pins": "i2c",
+        "background": "green",
+        "color": "black",
+        "backlight": true
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer_1798275144280_acgfsez20",
+      "top": -95,
+      "left": 342,
+      "attrs": {
+        "hasSignal": false
+      }
+    },
+    {
+      "type": "wokwi-resistor-220",
+      "id": "resistor_220_1798275181868_krskverw1",
+      "top": 130,
+      "left": 262,
+      "rotate": 90,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-resistor-220",
+      "id": "resistor_220_1798275197359_l4m3xh8bt",
+      "top": 125,
+      "left": 212,
+      "rotate": 90,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-resistor-220",
+      "id": "resistor_220_1798275204507_0j9oxs3ra",
+      "top": 132,
+      "left": 240,
+      "rotate": 90,
+      "attrs": {
+        "value": "220",
+        "power": "0.25"
+      }
+    },
+    {
+      "type": "wokwi-breadboard",
+      "id": "breadboard_1798275333856_31kdo9zmn",
+      "top": -272,
+      "left": -69,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pro-dc-motor",
+      "id": "pro_dc_motor_1798278553955_p7zuogz01",
+      "top": -315,
+      "left": -407,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-power-supply",
+      "id": "power_supply_1798279622944_cn5md97br",
+      "top": -442,
+      "left": -175,
+      "attrs": {
+        "mode": "dc",
+        "voltage": 5,
+        "frequency": 50,
+        "currentLimit": 1
+      }
+    },
+    {
+      "type": "wokwi-grove-relay",
+      "id": "grove_relay_1798280096771_2y6upq7uo",
+      "top": -235,
+      "left": -256,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp32:GND",
+      "breadboard_1798275333856_31kdo9zmn:bn.1",
+      "black",
+      []
+    ],
+    [
+      "esp32:3V3",
+      "breadboard_1798275333856_31kdo9zmn:bp.1",
+      "#cc0000",
+      []
+    ],
+    [
+      "ds3231_1798275084163_e94izln9z:GND",
+      "breadboard_1798275333856_31kdo9zmn:bn.2",
+      "black",
+      []
+    ],
+    [
+      "ds3231_1798275084163_e94izln9z:VCC",
+      "breadboard_1798275333856_31kdo9zmn:bp.2",
+      "#cc0000",
+      []
+    ],
+    [
+      "rgb_led_1798275108279_x9smswij0:G",
+      "resistor_220_1798275204507_0j9oxs3ra:1",
+      "#22c55e",
+      []
+    ],
+    [
+      "rgb_led_1798275108279_x9smswij0:B",
+      "resistor_220_1798275181868_krskverw1:1",
+      "#0000cc",
+      []
+    ],
+    [
+      "rgb_led_1798275108279_x9smswij0:R",
+      "resistor_220_1798275197359_l4m3xh8bt:1",
+      "#cc0000",
+      []
+    ],
+    [
+      "rgb_led_1798275108279_x9smswij0:COM",
+      "breadboard_1798275333856_31kdo9zmn:bn.21",
+      "black",
+      []
+    ],
+    [
+      "lcd1602_i2c_1798275121138_yv57xkxh0:GND",
+      "breadboard_1798275333856_31kdo9zmn:bn.20",
+      "black",
+      []
+    ],
+    [
+      "lcd1602_i2c_1798275121138_yv57xkxh0:VCC",
+      "breadboard_1798275333856_31kdo9zmn:bp.20",
+      "#cc0000",
+      []
+    ],
+    [
+      "dfr_soil_moisture_1798274691869_crtyfch17:GND",
+      "breadboard_1798275333856_31kdo9zmn:bn.4",
+      "black",
+      []
+    ],
+    [
+      "ds3231_1798275084163_e94izln9z:SDA",
+      "esp32:21",
+      "purple",
+      []
+    ],
+    [
+      "ds3231_1798275084163_e94izln9z:SCL",
+      "esp32:22",
+      "gray",
+      []
+    ],
+    [
+      "lcd1602_i2c_1798275121138_yv57xkxh0:SDA",
+      "esp32:21",
+      "#22c55e",
+      []
+    ],
+    [
+      "lcd1602_i2c_1798275121138_yv57xkxh0:SCL",
+      "esp32:22",
+      "#22c55e",
+      []
+    ],
+    [
+      "resistor_220_1798275197359_l4m3xh8bt:2",
+      "esp32:26",
+      "#cc0000",
+      []
+    ],
+    [
+      "resistor_220_1798275204507_0j9oxs3ra:2",
+      "esp32:25",
+      "#22c55e",
+      []
+    ],
+    [
+      "resistor_220_1798275181868_krskverw1:2",
+      "esp32:33",
+      "#0000cc",
+      []
+    ],
+    [
+      "buzzer_1798275144280_acgfsez20:1",
+      "breadboard_1798275333856_31kdo9zmn:bn.22",
+      "black",
+      []
+    ],
+    [
+      "buzzer_1798275144280_acgfsez20:2",
+      "esp32:19",
+      "cyan",
+      []
+    ],
+    [
+      "dfr_soil_moisture_1798274691869_crtyfch17:VCC",
+      "breadboard_1798275333856_31kdo9zmn:bp.4",
+      "#cc0000",
+      []
+    ],
+    [
+      "dfr_soil_moisture_1798274691869_crtyfch17:AOUT",
+      "esp32:34",
+      "#FF8C00",
+      []
+    ],
+    [
+      "power_supply_1798279622944_cn5md97br:GND",
+      "pro_dc_motor_1798278553955_p7zuogz01:-",
+      "black",
+      []
+    ],
+    [
+      "pro_dc_motor_1798278553955_p7zuogz01:+",
+      "grove_relay_1798280096771_2y6upq7uo:NO",
+      "#cc0000",
+      []
+    ],
+    [
+      "grove_relay_1798280096771_2y6upq7uo:COM",
+      "power_supply_1798279622944_cn5md97br:SIG",
+      "#22c55e",
+      []
+    ],
+    [
+      "grove_relay_1798280096771_2y6upq7uo:GND",
+      "breadboard_1798275333856_31kdo9zmn:bn.6",
+      "black",
+      []
+    ],
+    [
+      "grove_relay_1798280096771_2y6upq7uo:VCC",
+      "breadboard_1798275333856_31kdo9zmn:bp.6",
+      "#cc0000",
+      []
+    ],
+    [
+      "esp32:27",
+      "grove_relay_1798280096771_2y6upq7uo:SIG",
+      "#22c55e",
+      []
+    ]
+  ]
+}
